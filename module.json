@@ -1,0 +1,29 @@
+{
+  "id": "item-image-from-name",
+  "title": "Item Image From Name",
+  "description": "Adds an item-sheet header button to generate an item image from the item name using OpenAI Images.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Local Custom"
+    }
+  ],
+  "compatibility": {
+    "minimum": "12.331",
+    "verified": "13.351",
+    "maximum": "13.351"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "languages/en.json"
+    }
+  ],
+  "url": "",
+  "manifest": "",
+  "download": ""
+}

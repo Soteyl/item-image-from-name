@@ -1,0 +1,14 @@
+{
+  "IIFN.Settings.ApiKey.Name": "OpenAI API Token",
+  "IIFN.Settings.ApiKey.Hint": "OpenAI token used for image generation requests.",
+  "IIFN.Settings.Prompt.Name": "Prompt Template",
+  "IIFN.Settings.Prompt.Hint": "Template used to generate item art. Use {name} as placeholder for item name.",
+  "IIFN.Settings.Prompt.Default": "A colorful high-fantasy illustration of a single DnD item: {name}. Bright clean lighting, vivid colors, clear silhouette, and a light neutral background. Keep it non-magical unless the name explicitly implies magic. No text, no labels, no letters.",
+  "IIFN.Button.Label": "AI Image",
+  "IIFN.Button.Tooltip": "Generate image from item name",
+  "IIFN.Notify.MissingOwner": "You do not own this item.",
+  "IIFN.Notify.MissingName": "Item has no name.",
+  "IIFN.Notify.MissingToken": "Set OpenAI API Token in module settings first.",
+  "IIFN.Notify.ImageFailed": "Image generation failed. Check API token and prompt settings.",
+  "IIFN.Notify.ImageDone": "Generated image for \"{name}\"."
+}
